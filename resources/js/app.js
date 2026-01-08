@@ -1,2 +1,2 @@
 import './bootstrap';
-import './modules/filter.js'
+import './script.js'
